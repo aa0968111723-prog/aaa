@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "美食地圖製作收集",
+      "hasCanvas": false,
+      "bodyTextLen": 346,
+      "bodyTextHash": "91bde4a48b06e81e24cba5b03501fa067d4e044ca249e463a7cd827434374b81",
+      "bodyTextPrefix": "美食地圖製作收集 大學城 · 金雞母 · 大田寮 傳給夥伴 清點 · 打勾你推的店 吃過就點一下。要確認哪家，點右側開 Goog",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "美食地圖製作收集",
+      "hasCanvas": false,
+      "bodyTextLen": 341,
+      "bodyTextHash": "99242ae1bd0a5f173279ab9687967e69c0ede8a8f072a195e8239764449f1275",
+      "bodyTextPrefix": "美食地圖製作收集 大學城 · 金雞母 · 大田寮 清點 · 打勾你推的店 吃過就點一下。要確認哪家，點右側開 Google 地圖",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}
