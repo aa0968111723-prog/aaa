@@ -1,7 +1,7 @@
 import { o as __toESM } from "../_runtime.mjs";
 import { o as CATEGORIES, t as AREAS } from "./geo-csE52wry.mjs";
 import { n as require_react } from "../_libs/@radix-ui/react-compose-refs+[...].mjs";
-import { f as createRouter, g as createRootRoute, h as createFileRoute, l as Scripts, m as lazyRouteComponent, p as Outlet, u as HeadContent, v as useRouter } from "../_libs/@tanstack/react-router+[...].mjs";
+import { _ as createFileRoute, b as useRouter, d as Scripts, f as HeadContent, g as lazyRouteComponent, h as Outlet, m as createRouter, v as createRootRoute } from "../_libs/@tanstack/react-router+[...].mjs";
 import { n as require_jsx_runtime } from "../_libs/radix-ui__react-context+react.mjs";
 import { n as TSS_SERVER_FUNCTION, r as getServerFnById, t as createServerFn } from "./ssr.mjs";
 import { a as string, i as object, n as literal, o as union, r as number, t as _enum } from "../_libs/zod.mjs";
@@ -57,7 +57,7 @@ var resolveMapsLink = createServerFn({ method: "POST" }).validator(resolveSchema
 var addressSchema = object({ address: string().trim().min(4).max(200) });
 var geocodeAddress = createServerFn({ method: "POST" }).validator(addressSchema).handler(createSsrRpc("b278eeabff5369ba5989286e50f247816cf79463ec37de7d73a550fd20df577f"));
 //#endregion
-//#region node_modules/.nitro/vite/services/ssr/assets/router-HV7WeVxP.js
+//#region node_modules/.nitro/vite/services/ssr/assets/router-DbMqEOjs.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
 var __defProp = Object.defineProperty;
@@ -336,7 +336,7 @@ function PreviewHostBridge() {
 function AuthProvider({ children }) {
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsx)(import_jsx_runtime.Fragment, { children });
 }
-var styles_default = "/assets/styles-B7wd8ctL.css";
+var styles_default = "/assets/styles-BknYaKH7.css";
 var APP_NAME = "美食地圖製作收集";
 var Route$2 = createRootRoute({
 	head: () => ({
@@ -416,12 +416,12 @@ function Root() {
 		})]
 	});
 }
-var $$splitComponentImporter$1 = () => import("./routes-DWqCSDda.mjs");
+var $$splitComponentImporter$1 = () => import("./routes-Zvk71wqq.mjs");
 var Route$1 = createFileRoute("/")({
 	loader: () => listSpots(),
 	component: lazyRouteComponent($$splitComponentImporter$1, "component")
 });
-var $$splitComponentImporter = () => import("./map-D-w-Mi-i.mjs");
+var $$splitComponentImporter = () => import("./map-BhnypQqg.mjs");
 var Route = createFileRoute("/map")({
 	loader: () => listSpots(),
 	component: lazyRouteComponent($$splitComponentImporter, "component")
